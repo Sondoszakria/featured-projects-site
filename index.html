@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>project</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div id="demo" class="carousel slide" data-bs-ride="carousel">
+      <div class="position-absolute top-0 end-0 translate-middle-x mt-3 z-3">
+        <ul class="nav bg-dark bg-opacity-50 rounded-2">
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#pricing">Pricing</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#testimonials">Testimonials</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#demo"
+          data-bs-slide-to="0"
+          class="active"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#demo"
+          data-bs-slide-to="1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#demo"
+          data-bs-slide-to="2"
+        ></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="https://images.pexels.com/photos/169573/pexels-photo-169573.jpeg"
+            alt="Photo of Computer Laptop Near White Notebook and Ceramic Mug on
+          Table"
+            class="d-block"
+            style="width: 100%"
+          />
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://images.pexels.com/photos/3182773/pexels-photo-3182773.jpeg"
+            alt="Photo of Group of People Using Macbook While Discussing"
+            class="d-block"
+            style="width: 100%"
+          />
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://images.pexels.com/photos/3861963/pexels-photo-3861963.jpeg"
+            alt="Female Software Engineer Coding on Computer"
+            class="d-block"
+            style="width: 100%"
+          />
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        data-bs-target="#demo"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button
+        class="carousel-control-next"
+        data-bs-target="#demo"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+    <nav class="navbar text-bg-dark">
+      <div class="container d-flex flex-column p-5 align-items-start">
+        <h1 class="fw-bold">Ahmed Emam</h1>
+        <p class="fw-medium">
+          Fullstack .NET developer crafting fast, accessible web apps. I love
+          clean architecture, solid UX, and turning complex ideas into simple
+          products.
+        </p>
+      </div>
+    </nav>
+    <div class="container p-4">
+      <p class="h2 fw-semibold fs-3">Featured Projects</p>
+      <p>A few recent builds. Click through for details</p>
+    </div>
+    <div class="container">
+      <div class="row d-flex align-items-stretch">
+        <div class="col-md-3 mt-2 d-flex">
+          <div class="card flex-fill shadow-sm">
+            <img
+              class="card-img-top"
+              src="https://picsum.photos/seed/p1/600/400"
+              alt="No image"
+            />
+            <div class="card-body">
+              <h4 class="card-title fw-semibold">Lifting Inspecion Portal</h4>
+              <p class="card-text">
+                Multi-tenant dashboard with reports, role-based access, and
+                offline-first inspections.
+              </p>
+              <div class="d-grid">
+                <button
+                  type="button"
+                  class="btn btn-outline-primary col-sm btn-block"
+                >
+                  View Project
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 mt-2 d-flex">
+          <div class="card flex-fill shadow-sm">
+            <img
+              class="card-img-top"
+              src="https://picsum.photos/seed/p2/600/400"
+              alt="No image"
+            />
+            <div class="card-body">
+              <h4 class="card-title fw-semibold">Courses Academy</h4>
+              <p class="card-text">
+                .NET 9 + Onion architecture app with Identity, payments, and
+                instructor tooling
+              </p>
+              <div class="d-grid">
+                <button type="button" class="btn btn-outline-primary btn-block">
+                  View Project
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 mt-2 d-flex">
+          <div class="card flex-fill shadow-sm">
+            <img
+              class="card-img-top"
+              src="https://picsum.photos/seed/p3/600/400"
+              alt="No image"
+            />
+            <div class="card-body">
+              <h4 class="card-title fw-semibold">Legal Matters Connector</h4>
+              <p class="card-text">
+                Sync engine linking M365, NetDocuments, and CRM with audit logs
+                and retries.
+              </p>
+              <div class="d-grid">
+                <button type="button" class="btn btn-outline-primary btn-block">
+                  View Project
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 mt-2 d-flex">
+          <div class="card flex-fill shadow-sm">
+            <img
+              class="card-img-top"
+              src="https://picsum.photos/seed/p4/600/400"
+              alt="No image"
+            />
+            <div class="card-body">
+              <h4 class="card-title fw-semibold">Contacts Intelligence</h4>
+              <p class="card-text">
+                Search + pagination over millions of records with server-side
+                filtering.
+              </p>
+              <div class="d-grid">
+                <button
+                  type="button"
+                  class="btn btn-outline-primary mt-4 btn-block"
+                >
+                  View Project
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container mt-5">
+      <div class="row align-items-center">
+        <div class="col-md-8">
+          <div class="card mt-3">
+            <div class="card-body">
+              <h4 class="card-title fw-semibold">About Me</h4>
+              <p class="card-text">
+                15+ years building enterprise apps with .NET, SQL Server, and
+                modern front-end stacks. I mentor teams, design architectures,
+                and ship maintainable software
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card m-4">
+            <div class="card-body">
+              <h4 class="card-title fw-semibold">Get in Touch</h4>
+              <p class="card-text">
+                Available for consulting, training, and architecture reviews.
+              </p>
+              <div class="d-grid">
+                <button type="button" class="btn btn-success">Email Me</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section class="container w-75" id="pricing">
+      <div class="row align-items-stretch g-3">
+        <div class="col-md-6">
+          <div class="card rounded-4 shadow-lg mt-4 bt-3 bg-light h-100">
+            <div class="card-header mt-3 bg-light">
+              <h4 class="fw-bold fs-4">
+                <span class="badge bg-dark">Free</span>
+              </h4>
+              <p class="text-muted fs-6">For Freelancers</p>
+            </div>
+            <div class="card-body">
+              <h2 class="fs-1 fw-bold">
+                $0.00
+                <span
+                  class="fs-4 fw-medium"
+                  style="transform: translateY(0.5em); position: absolute"
+                  >/month</span
+                >
+              </h2>
+              <ul class="list-group list-group-flush mt-5">
+                <li class="list-group-item bg-light fs-5 fw-semibold border-0">
+                  <i class="bi bi-check-circle-fill mx-2"></i>Single User
+                </li>
+                <li class="list-group-item bg-light fs-5 fw-semibold border-0">
+                  <i class="bi bi-check-circle-fill mx-2"></i> +10 Downloads Per
+                  Month
+                </li>
+                <li class="list-group-item bg-light fs-5 fw-semibold border-0">
+                  <i class="bi bi-check-circle-fill mx-2"></i> Faster Files
+                </li>
+                <li class="list-group-item bg-light fs-5 fw-semibold border-0">
+                  <i class="bi bi-check-circle-fill mx-2"></i> +25 Custom Packs
+                </li>
+              </ul>
+            </div>
+            <div class="card-footer bg-light mb-2 border-0">
+              <div class="d-grid">
+                <button class="btn btn-dark rounded-4">Subscribe</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card rounded-4 shadow-lg mt-4 bt-3 bg-dark h-100">
+            <div class="card-header border-bottom mt-3">
+              <h4 class="fw-bold fs-4">
+                <span class="badge bg-success">Pro</span>
+              </h4>
+              <p class="text-light fs-6">For Agencies</p>
+            </div>
+            <div class="card-body">
+              <h2 class="fs-1 fw-bold text-bg-dark">
+                $100.00
+                <span
+                  class="fs-4 fw-medium"
+                  style="transform: translateY(0.5em); position: absolute"
+                  >/month</span
+                >
+              </h2>
+              <ul class="list-group list-group-flush mt-5">
+                <li
+                  class="list-group-item text-bg-dark fs-5 fw-semibold border-0"
+                >
+                  <i class="bi bi-check-circle-fill mx-2 text-success"></i>
+                  Unlimited Users
+                </li>
+                <li
+                  class="list-group-item text-bg-dark fs-5 fw-semibold border-0"
+                >
+                  <i class="bi bi-check-circle-fill mx-2 text-success"></i>
+                  Unlimited Downloads
+                </li>
+                <li
+                  class="list-group-item text-bg-dark fs-5 fw-semibold border-0"
+                >
+                  <i class="bi bi-check-circle-fill mx-2 text-success"></i>
+                  Fully-Editable Files
+                </li>
+                <li
+                  class="list-group-item text-bg-dark fs-5 fw-semibold border-0"
+                >
+                  <i class="bi bi-check-circle-fill mx-2 text-success"></i> +200
+                  Custom Packs
+                </li>
+                <li class="list-group-item text-bg-dark fs-5 fw-semibold">
+                  <i class="bi bi-check-circle-fill mx-2 text-success"></i>
+                  Immediate Support
+                </li>
+              </ul>
+            </div>
+            <div class="card-footer bg-dark mb-2 border-0">
+              <div class="d-grid">
+                <button class="btn btn-dark rounded-4 bg-success">
+                  Subscribe
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="testimonials">
+      <div
+        class="container my-sm-5 d-flex min-vh-100 align-items-center justify-content-center"
+      >
+        <div class="card rounded-4 shadow-lg bt-3 bg-light w-50">
+          <div class="card-body m-3">
+            <div class="row">
+              <div class="col-7 fs-4 fw-bold">
+                What others think about your product
+              </div>
+              <div class="col-5">
+                <div class="card">
+                  <div class="card-body">
+                    <h3 class="display-5 fw-semibold">
+                      <i class="fas fa-star text-warning"></i>
+                      4.8
+                    </h3>
+                    <p class="text-center fw-medium">Average Rating</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="vstack">
+              <form action="">
+                <div class="input-group mt-5">
+                  <span class="input-group-text rounded-start-4">
+                    <i class="fas fa-search"></i>
+                  </span>
+                  <input
+                    type="text"
+                    class="form-control rounded-end-4"
+                    placeholder="search Reviews"
+                  />
+                </div>
+                <h5 class="mt-5 fw-bold">Reviews</h5>
+                <div class="d-flex">
+                  <div class="col-1">
+                    <h5>5 <i class="fas fa-star text-warning fs-6"></i></h5>
+                  </div>
+                  <div class="col-11">
+                    <div class="progress" style="transform: translateY(0.5em)">
+                      <div
+                        class="progress-bar bg-warning"
+                        style="width: 80%"
+                      ></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex">
+                  <div class="col-1">
+                    <h5>4 <i class="fas fa-star text-warning fs-6"></i></h5>
+                  </div>
+                  <div class="col-11">
+                    <div class="progress" style="transform: translateY(0.5em)">
+                      <div
+                        class="progress-bar bg-warning"
+                        style="width: 60%"
+                      ></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex">
+                  <div class="col-1">
+                    <h5>3 <i class="fas fa-star text-warning fs-6"></i></h5>
+                  </div>
+                  <div class="col-11">
+                    <div class="progress" style="transform: translateY(0.5em)">
+                      <div
+                        class="progress-bar bg-warning"
+                        style="width: 30%"
+                      ></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex">
+                  <div class="col-1">
+                    <h5>2 <i class="fas fa-star text-warning fs-6"></i></h5>
+                  </div>
+                  <div class="col-11">
+                    <div class="progress" style="transform: translateY(0.5em)">
+                      <div
+                        class="progress-bar bg-warning"
+                        style="width: 60%"
+                      ></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex">
+                  <div class="col-1">
+                    <h5>1 <i class="fas fa-star text-warning fs-6"></i></h5>
+                  </div>
+                  <div class="col-11">
+                    <div class="progress" style="transform: translateY(0.5em)">
+                      <div
+                        class="progress-bar bg-warning"
+                        style="width: 40%"
+                      ></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-grid mt-5">
+                  <button class="btn btn-success rounded-2">
+                    Write Review
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="border-top">
+      <div class="container my-5 d-flex justify-content-between">
+        <p class="mb-0">© Captain Dev</p>
+        <p class="mb-0">Built with Bootstrap 5</p>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
